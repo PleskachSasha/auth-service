@@ -1,0 +1,15 @@
+[submodule "lib/cpp-httplib"]
+	path = lib/cpp-httplib
+	url = https://github.com/yhirose/cpp-httplib.git
+[submodule "lib/jwt-cpp"]
+	path = lib/jwt-cpp
+	url = https://github.com/Thalhammer/jwt-cpp.git
+[submodule "lib/mysql_orm"]
+	path = lib/mysql_orm
+	url = https://github.com/Ethiraric/mysql_orm.git
+[submodule "lib/googletest"]
+	path = lib/googletest
+	url = https://github.com/google/googletest.git
+[submodule "lib/json"]
+	path = lib/json
+	url = https://github.com/nlohmann/json.git
